@@ -1,61 +1,65 @@
-<h1 align="center">Hi 👋, I'm Fahim</h1>
-<h3 align="center">A passionate Front-End and WordPress Developer from Bangladesh 🇧🇩</h3>
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1220,45:172554,100:2563EB&height=180&section=header&text=Fahim's%20Interactive%20Portfolio&fontSize=36&fontColor=F8FAFC&fontAlignY=38&desc=Personal%20Website%20%7C%20Interactive%20Developer%20Profile&descAlignY=60&descSize=14" width="100%" alt="Fahim's Interactive Portfolio" />
+  <p><strong>A personal portfolio experience presenting profile information, skills, projects and development activity.</strong></p>
+  <p><a href="https://alredowanahmed.github.io/">Portfolio Site</a> · <a href="https://github.com/alredowanahmed/alredowanahmed.github.io">Source</a></p>
+  <p><img src="https://img.shields.io/badge/React-19-149ECA?style=flat-square&logo=react" alt="React" /> <img src="https://img.shields.io/badge/TypeScript-5-3178C6?style=flat-square&logo=typescript" alt="TypeScript" /> <img src="https://img.shields.io/badge/Vite-Build-646CFF?style=flat-square&logo=vite" alt="Vite" /> <img src="https://img.shields.io/badge/Vercel%20Analytics-enabled-111827?style=flat-square&logo=vercel" alt="Vercel Analytics" /></p>
+</div>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=fahimdj071&label=Profile%20views&color=0e75b6&style=flat" alt="fahimdj071" />
-</p>
+## Overview
 
----
+This repository contains an interactive personal portfolio implementation for **Al Redowan Ahmed Fahim**. The interface presents a profile introduction, technical skills, GitHub activity, social links and interactive visual elements in a dark, technology-inspired layout.
 
-### 👨‍💻 About Me
+The current application is built with React and TypeScript and includes reusable card components, a typing-text effect, optional background music controls, and Vercel Analytics integration.
 
-- 🔭 I’m currently building full-stack projects using **React.js**, **Next.js**, and **Node.js**
-- 🌱 Learning deeply about **TypeScript**, **MongoDB**, and **API integrations**
-- 🧠 Focused on building modern UIs, scalable APIs, and performance-driven web apps
-- ⚡ Fun Fact: I also have a background in **WordPress** and **elementor-based site building**
-- 📫 Reach me at: **fahimdj071@gmail.com**
+## Sections and components
 
----
+| Area | Description |
+|---|---|
+| Profile introduction | Name, role/title text and biography from the project constants |
+| Technology stack | Frontend, backend and tool categories |
+| GitHub activity | Profile statistics and contribution-oriented visuals |
+| Interactive UI | Card layouts and typing effect |
+| Optional audio | User-controlled background music toggle |
+| Analytics | Vercel Analytics component |
 
-### 🛠️ Tech Stack
+## Technology
 
-**Frontend**  
-![HTML](https://img.shields.io/badge/-HTML5-E34F26?logo=html5&logoColor=white)  
-![CSS](https://img.shields.io/badge/-CSS3-1572B6?logo=css3&logoColor=white)  
-![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?logo=javascript&logoColor=black)  
-![React](https://img.shields.io/badge/-React-61DAFB?logo=react&logoColor=black)  
-![Next.js](https://img.shields.io/badge/-Next.js-000000?logo=next.js&logoColor=white)  
-![Figma](https://img.shields.io/badge/-Figma-F24E1E?logo=figma&logoColor=white)
+- React
+- TypeScript
+- Vite
+- Tailwind CSS
+- Vercel Analytics
+- Reusable React components
 
-**Backend & Tools**  
-![Node.js](https://img.shields.io/badge/-Node.js-339933?logo=node.js&logoColor=white)  
-![Express.js](https://img.shields.io/badge/-Express.js-000000?logo=express&logoColor=white)  
-![MongoDB](https://img.shields.io/badge/-MongoDB-47A248?logo=mongodb&logoColor=white)  
-![MySQL](https://img.shields.io/badge/-MySQL-4479A1?logo=mysql&logoColor=white)  
-![Git](https://img.shields.io/badge/-Git-F05032?logo=git&logoColor=white)  
-![WordPress](https://img.shields.io/badge/-WordPress-21759B?logo=wordpress&logoColor=white)
+## Local development
 
----
+**Requirements:** Node.js 20+ recommended and npm.
 
-### 📈 GitHub Stats
+```bash
+git clone https://github.com/alredowanahmed/alredowanahmed.github.io.git
+cd alredowanahmed.github.io
+npm install
+npm run dev
+```
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=al-redowan&show_icons=true&theme=tokyonight" alt="Fahim's GitHub Stats" />
-</p>
+Build and preview:
 
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=al-redowan&theme=tokyonight" alt="Fahim's GitHub Streak" />
-</p>
+```bash
+npm run build
+npm run preview
+```
 
----
+## Content and deployment
 
-### 🌍 Let’s Connect
+- Profile details, technology lists and social URLs are configured in the project's source constants.
+- Verify all external links before deployment; remove placeholder or outdated destinations.
+- Use music and images only when you have the required rights.
+- Respect visitor preferences by keeping audio under explicit user control.
 
-[![Portfolio](https://img.shields.io/badge/-Portfolio-000?style=flat&logo=vercel&logoColor=white)](http://alredowanahmed.pro.bd)
-[![LinkedIn](https://img.shields.io/badge/-LinkedIn-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/alredowanahmed)
-[![Facebook](https://img.shields.io/badge/-Facebook-1877F2?logo=facebook&logoColor=white)](https://facebook.com/alredowanahmed)
-[![Mail](https://img.shields.io/badge/-Gmail-EA4335?logo=gmail&logoColor=white)](mailto:fahimdj071@gmail.com)
+## Live portfolio
 
----
+[alredowanahmed.github.io](https://alredowanahmed.github.io/)
 
-⭐️ From [@fahimdj071](https://github.com/alredowanahmed)
+## Author
+
+Created by **Protex** · [GitHub profile](https://github.com/alredowanahmed)
