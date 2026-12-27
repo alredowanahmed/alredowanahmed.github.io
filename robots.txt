@@ -1,4 +1,0 @@
-User-agent: *
-Allow: /
-
-Sitemap: https://alredowanahmed.pro.bd/sitemap.xml
